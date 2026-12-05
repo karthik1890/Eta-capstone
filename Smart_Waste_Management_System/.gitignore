@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+ecotrack.db
+.streamlit/secrets.toml
